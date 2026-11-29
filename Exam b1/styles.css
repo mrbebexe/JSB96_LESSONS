@@ -1,0 +1,40 @@
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    margin: 24px;
+}
+h1 {
+    color: #1e3a8a;
+}
+p {
+    color: #334155;
+    text-align: left;
+    line-height: 1.6;
+}
+img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+li {
+    text-align: left;
+    margin: 6px 0;
+}
+.skills-list,
+.social-list {
+    border: 2px solid #94a3b8;
+    border-radius: 8px;
+    padding: 12px 28px;
+    background-color: #ffffff;
+    max-width: 480px;
+}
+a {
+    color: #0284c7;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
